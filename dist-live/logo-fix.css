@@ -1,0 +1,48 @@
+/* THANOWEYA LOGO — safe-area wrapper: never visually crop the artwork */
+.brandLogo,
+.authGateLogo,
+.logo.big,
+.logo.big img{
+  box-sizing:border-box !important;
+  overflow:visible !important;
+  object-fit:contain !important;
+  object-position:center !important;
+  clip-path:none !important;
+  border-radius:0 !important;
+  transform:none !important;
+}
+
+.brandLogo{
+  width:52px !important;
+  height:52px !important;
+  flex:0 0 52px !important;
+  margin:0 !important;
+}
+
+.logo.big{
+  width:88px !important;
+  height:88px !important;
+  margin:0 auto 10px !important;
+  display:grid !important;
+  place-items:center !important;
+  background:transparent !important;
+  border-radius:0 !important;
+}
+
+.logo.big img{
+  width:88px !important;
+  height:88px !important;
+}
+
+.authGateLogo{
+  width:116px !important;
+  height:116px !important;
+  margin:0 auto 14px !important;
+  background:transparent !important;
+}
+
+.brand,
+.authGateCard,
+.oncard{
+  overflow:visible !important;
+}
