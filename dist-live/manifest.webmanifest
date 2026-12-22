@@ -1,0 +1,28 @@
+{
+  "name": "ثانويه",
+  "short_name": "ثانويه",
+  "description": "منصة دراسية لتنظيم مذاكرة 3 ثانوي",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0B0F14",
+  "theme_color": "#0B0F14",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/icons/thanaweya-palestine-192.jpg?v=20261007-logo-new",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ],
+  "id": "/",
+  "display_override": [
+    "standalone"
+  ],
+  "prefer_related_applications": false,
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  }
+}
